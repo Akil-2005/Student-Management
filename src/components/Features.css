@@ -1,0 +1,108 @@
+.features-section {
+  background-color: var(--secondary-color);
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  background-color: var(--bg-white);
+  padding: 32px;
+}
+
+.feature-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  background-color: rgba(37, 99, 235, 0.06);
+  border: 1px solid rgba(37, 99, 235, 0.1);
+  border-radius: var(--radius-md);
+  color: var(--cta-color);
+  margin-bottom: 24px;
+  transition: all var(--transition-normal);
+}
+
+.feature-card:hover .feature-icon-container {
+  background-color: var(--cta-color);
+  color: var(--bg-white);
+  transform: scale(1.05);
+}
+
+.feature-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--primary-color);
+}
+
+.feature-card-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 24px;
+  flex-grow: 1;
+}
+
+.feature-card-link {
+  background: none;
+  border: none;
+  color: var(--cta-color);
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  padding: 0;
+  transition: color var(--transition-fast);
+}
+
+.feature-card-link .arrow {
+  transition: transform var(--transition-fast);
+}
+
+.feature-card:hover .feature-card-link {
+  color: var(--cta-hover);
+}
+
+.feature-card:hover .feature-card-link .arrow {
+  transform: translateX(4px);
+}
+
+.features-cta {
+  margin-top: 56px;
+  text-align: center;
+  background-color: var(--bg-white);
+  border: 1px solid var(--neutral-color);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.features-cta p {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .features-cta {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
+  }
+  .features-cta p {
+    text-align: center;
+  }
+  .features-cta button {
+    width: 100%;
+  }
+}

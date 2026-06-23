@@ -1,0 +1,161 @@
+.why-us-section {
+  background-color: var(--bg-white);
+  border-top: 1px solid var(--neutral-color);
+  border-bottom: 1px solid var(--neutral-color);
+}
+
+.why-us-title {
+  font-size: 2.25rem;
+  margin-bottom: 16px;
+  line-height: 1.25;
+}
+
+.why-us-subtitle {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  margin-bottom: 36px;
+}
+
+.points-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.point-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.point-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background-color: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 50%;
+  color: var(--accent-color);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.point-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: 4px;
+}
+
+.point-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+/* Comparison Matrix Styling */
+.comparison-card {
+  background-color: var(--secondary-color);
+  border: 1px solid var(--neutral-color);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-lg);
+}
+
+.comparison-header {
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--neutral-color);
+  padding-bottom: 16px;
+}
+
+.comparison-header h3 {
+  font-size: 1.25rem;
+  color: var(--primary-color);
+  margin-bottom: 4px;
+}
+
+.comparison-header p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.comparison-table {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--neutral-color);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-white);
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.comparison-row {
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr 0.9fr;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--neutral-color);
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.comparison-row:last-child {
+  border-bottom: none;
+}
+
+.comparison-row.table-header {
+  background-color: var(--primary-color);
+  color: var(--bg-white);
+  font-weight: 600;
+  border-bottom: none;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.col-feature {
+  font-weight: 600;
+  color: var(--primary-color);
+  text-align: left;
+}
+
+.table-header .col-feature {
+  color: var(--bg-white);
+}
+
+.col-legacy {
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.col-edusmart {
+  text-align: center;
+}
+
+.text-red {
+  color: #EF4444;
+  font-size: 0.8rem;
+}
+
+.text-green {
+  color: var(--accent-color);
+}
+
+.font-bold {
+  font-weight: 600;
+}
+
+.comparison-footer button {
+  font-size: 0.9rem !important;
+}
+
+@media (max-width: 768px) {
+  .comparison-card {
+    padding: 20px;
+  }
+  .comparison-row {
+    padding: 10px 8px;
+    font-size: 0.775rem;
+  }
+}
